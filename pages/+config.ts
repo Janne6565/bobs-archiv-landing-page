@@ -1,10 +1,12 @@
 import type { Config } from "vike/types";
 import vikeReact from "vike-react/config";
+import { OG_IMAGE_URL, SITE_DESCRIPTION, SITE_TITLE } from "../lib/site";
 
 export default {
-  title: "Bobs Archiv",
-  description:
-    "Dein Archiv für Die drei Fragezeichen – Entdecke Folgen, verfolge deinen Hörfortschritt und öffne Folgen direkt auf Spotify, Apple Music oder Deezer.",
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  image: OG_IMAGE_URL,
+  lang: "de",
 
   prerender: true,
 

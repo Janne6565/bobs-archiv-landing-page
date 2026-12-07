@@ -17,11 +17,13 @@ export function HeroSection() {
             Bobs Archiv
           </h1>
           <p className="mb-4 text-xl text-primary font-medium">
-            Dein Archiv für Die drei Fragezeichen
+            Dein Archiv für Die drei ??? Hörspiele
           </p>
           <p className="mb-8 max-w-md text-muted-foreground leading-relaxed">
-            Entdecke alle Folgen, verfolge deinen Hörfortschritt und öffne
-            Episoden direkt auf Spotify, Apple Music oder Deezer.
+            Die kostenlose App für alle Die drei Fragezeichen Fans: Entdecke
+            alle Folgen, verfolge deinen Hörfortschritt und öffne Episoden
+            direkt auf Spotify, Apple Music oder Deezer. Für iPhone und
+            Android.
           </p>
           <DownloadButton />
         </div>
